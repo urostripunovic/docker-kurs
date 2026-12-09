@@ -37,6 +37,7 @@ Read the module README first, then do the lab.
 | # | Module |
 |---|---|
 | 0 | [Environment Setup](modules/00-setup/README.md) |
+| 1 | [Why Containers?](modules/01-why-containers/README.md) |
 
 ## Platforms
 
