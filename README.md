@@ -15,6 +15,8 @@ There will be cases where you would need to understand docker and this is one of
   cd docker-kurs
   ```
 
+- [Node.js](https://nodejs.org/) 24 or later, from Module 2 on. You run the course's application on your own machine once, everything else runs in containers.
+
 ## Layout
 
 Each module has its own folder under `modules/`:
@@ -38,6 +40,7 @@ Read the module README first, then do the lab.
 |---|---|
 | 0 | [Environment Setup](modules/00-setup/README.md) |
 | 1 | [Why Containers?](modules/01-why-containers/README.md) |
+| 2 | [Building Your First Image](modules/02-first-image/README.md) |
 
 ## Platforms
 
