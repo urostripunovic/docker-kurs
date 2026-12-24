@@ -1,6 +1,6 @@
 # Lab 2: Building a Node.js Application
 
-In this lab you build an image for a small TypeScript API, the backend you will keep working with for the rest of the course. You run it on your own machine, write its Dockerfile, get it running in a container, and then improve the image step by step.
+In this lab you build an image for a small TypeScript API, the backend you will keep working with for the rest of the course. You run it on your own machine, write its Dockerfile, get it running in a container, and then improve the image step by step. The first milestone is getting the list of notes from your container, in [Run it](#run-it).
 
 Do the [module README](README.md) first.
 
@@ -78,6 +78,8 @@ The container is running, so read its logs. The application prints a line for ev
 
 Find out what is wrong with the `docker run` command. Remove the `api` container and run it again with the command fixed.
 
+The container starts right away, but the application inside it needs a moment before it can answer. Until then the page looks as broken as before. Wait for the application's startup line in `docker logs api`, then reload. If the page still doesn't load, the command is still wrong.
+
 You can also leave the command alone and change the port the application listens on. Look at how `src/server.ts` picks its port, and set it in the Dockerfile so that `-p 8080:80` works. Then build the image again and replace the container:
 
 ```bash
@@ -86,7 +88,9 @@ docker rm -f api
 docker run -d --name api -p 8080:80 notes-api
 ```
 
-The page should load now. You need these three commands many times in this lab. From here on, **rebuild and rerun** means running them from `app`.
+The page should load now, and <http://localhost:8080/notes> shows the notes as JSON. That's the first milestone: your own image, running in a container.
+
+You need the three commands above many times in this lab. From here on, **rebuild and rerun** means running them from `app`.
 
 `env` prints the environment variables. Run it inside the `api` container and find the one you set. Where do you think `NODE_VERSION` comes from?
 

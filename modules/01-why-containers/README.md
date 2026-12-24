@@ -75,6 +75,8 @@ An exited container stays on your machine until you remove it, as you saw in [A 
 
 ## Looking into a running container
 
+You'll use these three commands in the [lab](lab.md), once you have a container running. Here is what each one does:
+
 A container usually runs in the background, out of sight. `docker logs` shows what its main process, the command the container started with, has printed, both its normal output (*stdout*) and its errors (*stderr*). Docker keeps that output, so you can read it whenever you want:
 
 ```bash
@@ -130,7 +132,7 @@ For how to search `--help` and where the online reference is, see [Getting help]
 
 ### `Conflict. The container name "/…" is already in use`
 
-Container names are unique. A container with that name already exists, running or exited, and `docker container ls -a` shows it. Remove it with `docker rm -f <name>`, or pick another name.
+Container names are unique. A container with that name already exists, running or exited, and `docker container ls -a` shows it. If it is left over from a lab, remove it with `docker rm -f <name>`. If it is something else, leave it alone and pick another name for yours.
 
 ### `Bind for 0.0.0.0:8080 failed: port is already allocated`
 

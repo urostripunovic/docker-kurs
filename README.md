@@ -36,6 +36,10 @@ Read the module README first, then do the lab.
 
 ## Modules
 
+Modules 0 to 2 are the core of the course. You start from zero and end with a small API running in a container, from an image you built yourself. If that's all you need, you can stop there.
+
+Module 3 and up are for when you want to go further, towards a complete application stack. New modules are added to the table as they are finished.
+
 | # | Module |
 |---|---|
 | 0 | [Environment Setup](modules/00-setup/README.md) |

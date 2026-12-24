@@ -47,6 +47,8 @@ On Linux both commands report the same kernel. Compare the version number (the f
 
 `id` prints `uid=0(root)`, so the process inside the container runs as root. User ID 0 is root on every Linux system. Whether that root can do anything on your machine depends on how your files reach the container, and that differs between macOS and Linux.
 
+A shared folder can be changed from inside the container, not only read. Add `:ro` (read-only) at the end, as in `-v /path/on/your/machine:/path/in/the/container:ro`, and the container can read the files but not change them. It can still read everything in the folder, so be careful what you share.
+
 ### macOS
 
 Sharing `/Applications` fails with `mounts denied`, and the error points you to Docker Desktop's file sharing settings. Your containers run inside Docker Desktop's Linux VM, not on your Mac, so they can't see any of your Mac's files unless Docker Desktop passes them into the VM. The list of shared folders decides which ones it passes. That is the boundary the [module README](README.md#why-mac-and-windows-need-docker-desktop) describes. Linux has no VM and no such list, so the daemon can share any folder on the machine, as the [Linux answer](#linux) shows.

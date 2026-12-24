@@ -97,6 +97,9 @@ Coming later.
 
 ## Verify your installation
 
+> [!IMPORTANT]
+> Open a new terminal window first. One that was already open during the install may not find everything Docker added.
+
 From the root of this repository, run the check script:
 
 ```bash
@@ -185,6 +188,7 @@ The daemon is running, but your user may not use it. This is Linux only.
 The daemon is running, but it cannot download the image from Docker Hub. Run `docker run --rm hello-world` yourself and read the error.
 
 - **`toomanyrequests`:** Docker Hub limits how many images can be downloaded without an account, counted per network address. Shared office networks hit the limit often. Wait a while, try another network, or sign in with a free Docker Hub account using `docker login`, which raises the limit.
+- **`docker-credential-desktop`: executable file not found (macOS):** your terminal was open before Docker Desktop was installed. Open a new terminal window and try again.
 - **A timeout, or an error mentioning `dial tcp`:** Docker cannot reach the internet. If your network uses a proxy, Docker has to be told about it. On macOS, set it in Docker Desktop's **Settings** under **Proxies**. On Linux, follow <https://docs.docker.com/engine/daemon/proxy/>.
 
 ---

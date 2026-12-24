@@ -54,7 +54,7 @@ if [ "$daemon_ok" -eq 1 ]; then
     pass "hello-world container ran"
   else
     fail "hello-world container failed" \
-         "Run: docker run --rm hello-world and read the error. Usually network or proxy settings, or Docker Hub's pull rate limit (shared office networks hit it often)."
+         "Run: docker run --rm hello-world and read the error. If it mentions docker-credential-desktop, open a new terminal window. Otherwise it is usually network or proxy settings, or Docker Hub's pull rate limit (shared office networks hit it often)."
   fi
 else
   printf '⏭️  Skipping container test, daemon not available\n'
